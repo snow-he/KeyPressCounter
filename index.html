@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Switch Counter</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" href="https://fav.farm/🔘">
+</head>
+
+<body>
+    <div class="app-container">
+        <header>
+            <h1>Switch Counter</h1>
+            <div class="status-indicator" id="statusIndicator">Offline</div>
+        </header>
+
+        <main>
+            <div class="counter-display" id="counterDisplay">
+                <span class="count-value" id="countValue">0</span>
+                <span class="count-label">CLICKS DETECTED</span>
+            </div>
+
+            <div class="visualizer-container">
+                <canvas id="audioVisualizer"></canvas>
+            </div>
+
+            <div class="controls-container">
+                <button id="toggleBtn" class="primary-btn">
+                    <span class="icon">🎙️</span> Start Listening
+                </button>
+                <button id="resetBtn" class="secondary-btn">
+                    <span class="icon">🔄</span> Reset
+                </button>
+            </div>
+
+            <div class="settings-panel">
+                <label for="sensitivitySlider">
+                    Sensitivity: <span id="sensitivityValue">50%</span>
+                </label>
+                <input type="range" id="sensitivitySlider" min="1" max="100" value="50">
+                <p class="hint">Adjust if clicks are missed or background noise is counted.</p>
+            </div>
+        </main>
+    </div>
+    <script src="app.js"></script>
+</body>
+
+</html>
